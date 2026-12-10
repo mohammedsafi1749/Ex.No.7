@@ -1,4 +1,4 @@
-# EX. NO. 7: DEVELOPING A PROMPT-BASED PERSONAL PRODUCTIVITY APPLICATION
+# EX. NO. 7: Developing A Prompt-Based Personal Productivity Application
 
 ## REG NO: 212224060156
 ---
